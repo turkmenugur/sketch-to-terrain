@@ -1,0 +1,6 @@
+.DS_Store
+blender/frames/
+blender/*.blend*
+blender/*.log
+blender/cover.png
+blender/*.mp4
