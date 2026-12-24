@@ -56,3 +56,7 @@ Notebook'lar sırayla çalıştırılır. Render için `blender/` klasöründe:
 blender -b --python render.py -- still
 blender -b --python render.py -- anim
 ```
+
+## Lisans
+
+Kod [MIT](LICENSE) lisanslıdır. Eğitim verisi GeoMeld kendi lisansına (Apache 2.0) tabidir.
